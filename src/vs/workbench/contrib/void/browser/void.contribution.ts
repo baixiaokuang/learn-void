@@ -5,6 +5,7 @@
 
 
 // register inline diffs
+import './_dummyContrib.js'
 import './editCodeService.js'
 
 // register Sidebar pane, state, actions (keybinds, menus) (Ctrl+L)

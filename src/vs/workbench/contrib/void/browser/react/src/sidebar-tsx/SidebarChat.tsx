@@ -3114,6 +3114,7 @@ export const SidebarChat = () => {
 
 	const landingPageInput = <div>
 		<div className='pt-8'>
+			<h1> Welcome to BeiwangAI! </h1>
 			{inputChatArea}
 		</div>
 	</div>
